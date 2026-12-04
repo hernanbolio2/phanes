@@ -1,0 +1,106 @@
+LICENCIA DE USO DE PHANES
+Versión 1.0 · 2026
+
+Copyright © 2026 Hernán Bolio. Todos los derechos reservados.
+
+Lee esta licencia antes de instalar o usar Phanes. Al instalarlo o usarlo
+aceptas sus términos. Si no los aceptas, no instales ni uses el Software.
+
+1. DEFINICIONES
+«Software»: el programa Phanes, sus archivos ejecutables, recursos,
+documentación, iconos y actualizaciones. «Titular»: Hernán Bolio, persona
+física, autor y titular de los derechos patrimoniales del Software.
+«Usuario»: la persona que instala o usa el Software.
+
+2. TITULARIDAD
+El Software está protegido por la Ley Federal del Derecho de Autor y los
+tratados internacionales aplicables. El Software se licencia, no se vende.
+El Titular conserva todos los derechos que esta licencia no concede de
+forma expresa, incluidos el código fuente, el nombre «Phanes» y su logotipo.
+
+3. LICENCIA QUE SE CONCEDE
+El Titular concede al Usuario una licencia gratuita, no exclusiva,
+intransferible y revocable para instalar y usar el Software en equipos de
+su propiedad o bajo su control, únicamente con fines:
+  a) personales;
+  b) educativos (docencia, aprendizaje y formación); y
+  c) de investigación,
+siempre que ese uso no implique decisiones sobre la atención de pacientes.
+El Usuario puede compartir copias completas y sin modificar del instalador
+oficial, sin cobrar por ellas y con esta licencia incluida.
+
+4. USOS NO PERMITIDOS
+Sin autorización previa y por escrito del Titular, el Usuario no puede:
+  a) usar el Software para diagnóstico, tratamiento, cribado, triaje,
+     planeación de procedimientos ni ninguna otra decisión clínica sobre
+     pacientes;
+  b) vender, alquilar, prestar a cambio de pago, sublicenciar o
+     distribuir comercialmente el Software, ni incluirlo en productos o
+     servicios de pago;
+  c) modificar, traducir, adaptar, descompilar, desensamblar o aplicar
+     ingeniería inversa al Software, salvo en la medida en que la ley
+     aplicable lo permita expresamente pese a esta limitación;
+  d) distribuir versiones modificadas o partes separadas del Software;
+  e) eliminar o alterar los avisos de derechos de autor, de esta licencia
+     o de los componentes de terceros; ni
+  f) usar el nombre «Phanes», su logotipo o el nombre del Titular para
+     promocionar productos o servicios.
+
+5. COMPONENTES DE TERCEROS
+El Software incluye componentes de terceros (por ejemplo, DCMTK y
+OpenJPEG) que se distribuyen bajo sus propias licencias de código abierto.
+Esos componentes se rigen por sus licencias, cuyo texto íntegro se incluye
+con el Software («Acerca de Phanes» › «Componentes de terceros»). Nada en
+esta licencia limita los derechos que esas licencias otorgan sobre dichos
+componentes.
+
+6. NO ES UN DISPOSITIVO MÉDICO
+El Software no es un dispositivo médico, no cuenta con registro sanitario
+(COFEPRIS, FDA, marcado CE ni equivalentes) y no está validado para
+diagnóstico. Sus mediciones, cálculos, estadísticas y reconstrucciones son
+aproximados y pueden contener errores. Toda información obtenida con el
+Software debe verificarse con un sistema validado y por personal
+calificado.
+
+7. DATOS PERSONALES
+El Software procesa las imágenes de forma local y no envía datos de
+pacientes al Titular. El Usuario es el único responsable de obtener los
+consentimientos necesarios y de proteger la información de salud que
+procese, conforme a la normativa aplicable (en México, entre otras, la Ley
+Federal de Protección de Datos Personales en Posesión de los Particulares
+y la NOM-024-SSA3-2012).
+
+8. SIN GARANTÍA
+EL SOFTWARE SE PROPORCIONA «TAL CUAL» Y «SEGÚN DISPONIBILIDAD», SIN
+GARANTÍAS DE NINGÚN TIPO, EXPRESAS O IMPLÍCITAS, INCLUIDAS LAS DE
+COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO, EXACTITUD Y NO
+INFRACCIÓN. El Titular no garantiza que el Software funcione sin errores o
+interrupciones ni que sus resultados sean correctos.
+
+9. LIMITACIÓN DE RESPONSABILIDAD
+EN LA MEDIDA MÁXIMA QUE PERMITA LA LEY, EL TITULAR NO SERÁ RESPONSABLE DE
+NINGÚN DAÑO O PERJUICIO, DIRECTO O INDIRECTO, INCLUIDOS LA PÉRDIDA DE
+DATOS, LOS DAÑOS DERIVADOS DE DECISIONES CLÍNICAS O LOS DAÑOS A TERCEROS,
+QUE RESULTEN DEL USO O DE LA IMPOSIBILIDAD DE USAR EL SOFTWARE, AUN SI
+SE ADVIRTIÓ DE SU POSIBILIDAD.
+
+10. TERMINACIÓN
+Esta licencia termina de forma automática si el Usuario incumple
+cualquiera de sus términos. Al terminar, el Usuario debe dejar de usar el
+Software y eliminar todas sus copias. Las secciones 2, 4 y 6 a 12
+subsisten a la terminación.
+
+11. CAMBIOS
+El Titular puede publicar nuevas versiones de esta licencia. Cada versión
+del Software se rige por la licencia que la acompaña.
+
+12. LEY APLICABLE Y JURISDICCIÓN
+Esta licencia se rige por las leyes federales de los Estados Unidos
+Mexicanos. Para su interpretación y cumplimiento, las partes se someten a
+los tribunales competentes de Colima, Colima, México, y renuncian a
+cualquier otro fuero que pudiera corresponderles por razón de su domicilio
+presente o futuro.
+
+13. PERMISOS ADICIONALES
+Cualquier uso no previsto en la sección 3, incluido el uso clínico,
+comercial o institucional, requiere autorización por escrito del Titular.

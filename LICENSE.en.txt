@@ -1,0 +1,108 @@
+PHANES LICENSE AGREEMENT
+Version 1.0 · 2026
+
+Reference translation. The Spanish version (LICENSE) is the governing
+text; in case of any discrepancy, the Spanish version prevails.
+
+Copyright © 2026 Hernán Bolio. All rights reserved.
+
+Read this license before installing or using Phanes. By installing or
+using it you accept its terms. If you do not accept them, do not install
+or use the Software.
+
+1. DEFINITIONS
+"Software": the Phanes program, its executable files, resources,
+documentation, icons and updates. "Owner": Hernán Bolio, an individual,
+author and holder of the economic rights in the Software. "User": the
+person who installs or uses the Software.
+
+2. OWNERSHIP
+The Software is protected by the Mexican Federal Copyright Law (Ley
+Federal del Derecho de Autor) and applicable international treaties. The
+Software is licensed, not sold. The Owner retains all rights not expressly
+granted by this license, including the source code, the name "Phanes"
+and its logo.
+
+3. LICENSE GRANTED
+The Owner grants the User a free, non-exclusive, non-transferable and
+revocable license to install and use the Software on computers the User
+owns or controls, solely for:
+  a) personal purposes;
+  b) educational purposes (teaching, learning and training); and
+  c) research,
+provided that such use does not involve decisions about patient care.
+The User may share complete, unmodified copies of the official installer,
+free of charge and with this license included.
+
+4. PROHIBITED USES
+Without the Owner's prior written authorization, the User may not:
+  a) use the Software for diagnosis, treatment, screening, triage,
+     procedure planning or any other clinical decision about patients;
+  b) sell, rent, lend for a fee, sublicense or commercially distribute
+     the Software, or include it in paid products or services;
+  c) modify, translate, adapt, decompile, disassemble or reverse
+     engineer the Software, except to the extent that applicable law
+     expressly permits it notwithstanding this limitation;
+  d) distribute modified versions or separate parts of the Software;
+  e) remove or alter the copyright notices, this license or the notices
+     of third-party components; or
+  f) use the name "Phanes", its logo or the Owner's name to promote
+     products or services.
+
+5. THIRD-PARTY COMPONENTS
+The Software includes third-party components (for example, DCMTK and
+OpenJPEG) distributed under their own open-source licenses. Those
+components are governed by their licenses, whose full text is included
+with the Software ("About Phanes" › "Third-party components"). Nothing
+in this license limits the rights those licenses grant over such
+components.
+
+6. NOT A MEDICAL DEVICE
+The Software is not a medical device, has no regulatory clearance
+(COFEPRIS, FDA, CE marking or equivalent) and is not validated for
+diagnosis. Its measurements, calculations, statistics and reconstructions
+are approximate and may contain errors. Any information obtained with the
+Software must be verified with a validated system and by qualified
+personnel.
+
+7. PERSONAL DATA
+The Software processes images locally and does not send patient data to
+the Owner. The User is solely responsible for obtaining any required
+consent and for protecting the health information processed, in
+accordance with applicable regulations (in Mexico, among others, the
+Federal Law on Protection of Personal Data Held by Private Parties and
+NOM-024-SSA3-2012).
+
+8. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND NON-INFRINGEMENT. The Owner
+does not warrant that the Software will operate without errors or
+interruptions or that its results will be correct.
+
+9. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE OWNER SHALL NOT BE LIABLE FOR
+ANY DAMAGE OR LOSS, DIRECT OR INDIRECT, INCLUDING LOSS OF DATA, DAMAGES
+ARISING FROM CLINICAL DECISIONS OR DAMAGES TO THIRD PARTIES, RESULTING
+FROM THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES.
+
+10. TERMINATION
+This license terminates automatically if the User breaches any of its
+terms. Upon termination, the User must stop using the Software and delete
+all copies. Sections 2, 4 and 6 through 12 survive termination.
+
+11. CHANGES
+The Owner may publish new versions of this license. Each version of the
+Software is governed by the license that accompanies it.
+
+12. GOVERNING LAW AND JURISDICTION
+This license is governed by the federal laws of the United Mexican
+States. For its interpretation and enforcement, the parties submit to the
+competent courts of Colima, Colima, Mexico, and waive any other
+jurisdiction that may correspond to them by reason of their present or
+future domicile.
+
+13. ADDITIONAL PERMISSIONS
+Any use not provided for in section 3, including clinical, commercial or
+institutional use, requires the Owner's written authorization.

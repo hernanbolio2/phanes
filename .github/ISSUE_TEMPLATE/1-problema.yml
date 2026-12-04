@@ -1,0 +1,62 @@
+name: Reportar un problema
+description: Algo no funciona, se traba o se cierra.
+title: "[Problema] "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar Phanes.
+
+        > ⚠️ **No adjuntes estudios, capturas ni nombres de pacientes reales.** Describe el problema con palabras o usa imágenes anonimizadas. Los reportes con datos de pacientes se borrarán.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Phanes
+      description: Menú Phanes › Acerca de Phanes.
+      placeholder: "1.0 Beta 1 (1706)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: Versión de macOS y modelo de Mac
+      placeholder: "macOS 26.1 · MacBook Air M2, 8 GB"
+    validations:
+      required: true
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué esperabas y qué ocurrió en su lugar.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrí una TC de cráneo de 300 cortes (JPEG Lossless)
+        2. Cambié a 2×2
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: estudio
+    attributes:
+      label: Tipo de estudio (sin datos del paciente)
+      description: Modalidad, número de cortes, tamaño de imagen y compresión, si los conoces.
+      placeholder: "TC · 324 cortes · 512×512 · JPEG Lossless"
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro de diagnóstico
+      description: Si la app se trabó, pega aquí el contenido de ~/Library/Logs/Phanes/respuesta.log (no contiene datos de pacientes).
+      render: text
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: Confirmo que este reporte no incluye datos, imágenes ni nombres de pacientes reales.
+          required: true

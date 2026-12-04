@@ -1,0 +1,24 @@
+name: Sugerir una mejora
+description: Una función nueva o un cambio que te ayudaría.
+title: "[Sugerencia] "
+labels: ["sugerencia"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      description: Describe la mejora y para qué la usarías.
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Cómo lo resuelves hoy o cómo lo hace otro visor que conozcas.
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: Confirmo que esta sugerencia no incluye datos, imágenes ni nombres de pacientes reales.
+          required: true
