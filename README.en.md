@@ -83,7 +83,7 @@ Phanes is a free, independent project, built with clinical practice in mind. If 
 
 ## Contact
 
-Clinical, commercial or institutional use permissions and other inquiries: **[hernanboliom@gmail.com](mailto:hernanboliom@gmail.com)**. For bugs and suggestions, use [Issues](https://github.com/hernanbolio2/phanes/issues/new/choose). Do not send patient data by email.
+Contact (questions, feedback, testing, and clinical, commercial or institutional use permissions): **[phanesmedical@gmail.com](mailto:phanesmedical@gmail.com)**. For bugs and suggestions, use [Issues](https://github.com/hernanbolio2/phanes/issues/new/choose). Do not send patient data by email.
 
 ## License
 

@@ -83,7 +83,7 @@ Phanes es un proyecto gratuito e independiente, hecho con la práctica clínica 
 
 ## Contacto
 
-Permisos de uso clínico, comercial o institucional y otras consultas: **[hernanboliom@gmail.com](mailto:hernanboliom@gmail.com)**. Para errores y sugerencias, usa [Issues](https://github.com/hernanbolio2/phanes/issues/new/choose). No envíes datos de pacientes por correo.
+Contacto (dudas, comentarios, pruebas y permisos de uso clínico, comercial o institucional): **[phanesmedical@gmail.com](mailto:phanesmedical@gmail.com)**. Para errores y sugerencias, usa [Issues](https://github.com/hernanbolio2/phanes/issues/new/choose). No envíes datos de pacientes por correo.
 
 ## Licencia
 

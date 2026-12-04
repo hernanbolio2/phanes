@@ -3,9 +3,9 @@ contact_links:
   - name: Sitio de Phanes
     url: https://hernanbolio2.github.io/phanes/
     about: Instalación, requisitos y uso previsto.
-  - name: Permisos de uso y otras consultas
-    url: mailto:hernanboliom@gmail.com
-    about: Uso clínico, comercial o institucional. No envíes datos de pacientes.
+  - name: Contacto por correo
+    url: mailto:phanesmedical@gmail.com
+    about: Dudas, comentarios, pruebas y permisos de uso. No envíes datos de pacientes.
   - name: Apoyar el proyecto
     url: https://ko-fi.com/phanesproject
     about: Donativos en Ko-fi.
